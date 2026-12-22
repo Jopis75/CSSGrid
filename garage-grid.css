@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #eef1f5;
+    font-family: Arial, sans-serif;
+}
+
+.garage-container {
+    width: min(900px, 90vw);
+}
+
+h1 {
+    text-align: center;
+}
+
+.grid-garage {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(3, 150px);
+    gap: 12px;
+    padding: 12px;
+    background: #30343a;
+    border: 4px solid #1f2226;
+}
+
+.roadway,
+.parking-spot {
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+}
+
+.roadway {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    background: #808080;
+    color: white;
+    writing-mode: horizontal-tb;
+    letter-spacing: 2px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.parking-spot {
+    background: #D3D3D3;
+    border: 4px solid #FF4500;
+    font-size: 3.0rem;
+}
+
+.spot-1 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.spot-2 {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.spot-3 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.spot-4 {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.vip-limo {
+    grid-column: 3;
+    grid-row: 2 / span 2;
+    background: #DAA520;
+    border-color: #FF4500;
+}
